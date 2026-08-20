@@ -260,6 +260,19 @@ The completed W1D5 project contains:
 * Output evidence
 * Git branch and commits
 
+## Self-Review Checklist
+
+- [x] Loaded the Indian student performance dataset
+- [x] Generated numeric distribution plots
+- [x] Generated correlation heatmap
+- [x] Generated categorical analysis plots
+- [x] Generated boxplots
+- [x] Generated study-hours score trend
+- [x] Saved visualization outputs
+- [x] Used clean and commented Python code
+- [x] Tested the script successfully
+- [x] Completed Git workflow
+
 ## Conclusion
 
 The project demonstrates how Matplotlib and Seaborn can transform raw student-performance data into useful visual insights.
